@@ -1,5 +1,15 @@
 You will find below suggested configurations for different screen size.  <br/>
 Don't be afraid to try all the options and be creative.
+# Table of Content
+- [480x320 Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#480x320---option-a)
+- [480x320 Option B](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#480x320---option-b)
+- [480x320 Option C](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#480x320---option-c)
+- [480x320 Option D](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#480x320---option-d)
+- [800x480 Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#800x480---option-a)
+- [800x480 Option B](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#800x480---option-b)
+- [1024x600](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#1024x600)
+- [Large Screen](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#large-screen)
+- [Imperial](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki/Home/_edit#imperial)
 
 # 480x320 - Option A
 ![480x320 - Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_1.jpg?raw=true)
@@ -92,8 +102,8 @@ var showHourlyIcon = false;<br/>
 
 ***
 
-# 1024x600 - Option A
-![1024x600 - Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/600x1024_1.jpg?raw=true)
+# 1024x600
+![1024x600](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/600x1024_1.jpg?raw=true)
 var forecastNbOfDays = 7;<br/> 
 var hourlyNbOfHours = 24;<br/> 
 var showScrollingAlerts = true;<br/>
@@ -123,7 +133,7 @@ var showHourlyIcon = true;<br/>
 ***
 
 # Imperial
-![Imperial](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/Imperial.jpg?raw=true)
+![Imperial](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/imperial.jpg?raw=true)
 var units = "us";<br/> 
 var degreeSymbol = "F";<br/> 
 var rainPrecUnit = "in";<br/>
