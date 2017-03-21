@@ -1,9 +1,7 @@
-# Documentation
-
 You will find below suggested configurations for different screen size.  <br/>
 Don't be afraid to try all the options and be creative.
 
-## 480x320 - Option A
+# 480x320 - Option A
 ![480x320 - Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_1.jpg?raw=true)
 var forecastNbOfDays = 0;<br/>
 var hourlyNbOfHours = 11; <br/>
@@ -18,7 +16,7 @@ var showHourlyIcon = false;<br/>
 
 ***
 
-## 480x320 - Option B
+# 480x320 - Option B
 ![480x320 - Option B](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_2.jpg?raw=true)
 
 var forecastNbOfDays = 0;<br/> 
@@ -34,7 +32,7 @@ var showHourlyIcon = true;<br/>
 
 ***
 
-## 480x320 - Option C
+# 480x320 - Option C
 ![480x320 - Option C](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_3.jpg?raw=true) 
 var forecastNbOfDays = 3;<br/> 
 var hourlyNbOfHours = 0;<br/> 
@@ -49,7 +47,7 @@ var showHourlyIcon = false;<br/>
 
 ***
 
-## 480x320 - Option D
+# 480x320 - Option D
 ![480x320 - Option D](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_4.jpg?raw=true)
 var forecastNbOfDays = 5;<br/> 
 var hourlyNbOfHours = 0;<br/> 
@@ -64,7 +62,7 @@ var showHourlyIcon = false;<br/>
 
 ***
 
-## 800x480 - Option A
+# 800x480 - Option A
 ![800x480 - Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/480x800_1.jpg?raw=true)
 var forecastNbOfDays = 5;<br/> 
 var hourlyNbOfHours = 18;<br/> 
