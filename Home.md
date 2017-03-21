@@ -9,6 +9,7 @@ Don't be afraid to try all the options and be creative.
 - [800x480 Option B](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki#800x480---option-b)
 - [1024x600](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki#1024x600)
 - [Large Screen](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki#large-screen)
+- [Imperial](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki#imperial)
 
 # 480x320 - Option A
 ![480x320 - Option A](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/320x480_1.jpg?raw=true)
