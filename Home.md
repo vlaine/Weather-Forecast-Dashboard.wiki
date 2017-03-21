@@ -150,3 +150,19 @@ var showCurrentDateTime = true;<br/>
 var showForecastIcon = true;<br/>
 var showForecastSummary = true;<br/>
 var showHourlyIcon = true
+
+***
+
+# French / Français
+![French](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/francais.PNG?raw=true)
+var lang = "fr";<br/>
+var units = "ca"; // or si<br/>
+var degreeSymbol = "C";<br/>
+var rainPrecUnit = "mm";<br/>
+var snowPrecUnit = "cm";<br/>
+var windUnit = "km/h"<br/>
+var todayLabel = "Aujourd'hui";<br/>
+var windLabel = "vent";<br/>
+var apparentTempLabel = "ressentie";<br/>
+var week = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];<br/>
+var month = ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'];<br/>
