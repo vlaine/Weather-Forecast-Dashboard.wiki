@@ -20,7 +20,7 @@ Don't be afraid to try all the options and be creative.
 - [French / Français](https://github.com/vlaine/Weather-Forecast-Dashboard/wiki#french--français)
 
 # Options
-![Options](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/options.png?raw=true)
+[![Options](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/options.png?raw=true)](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/options.png?raw=true)
 
 # Themes
 ## Blue
