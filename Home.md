@@ -31,17 +31,22 @@ Don't be afraid to try all the options and be creative.
 ![White](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/ThemeWhite.png?raw=true)
 
 # Large Screen
-![Large Screen](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/largeScreen.jpg?raw=true)
+![Large Screen](https://github.com/vlaine/Weather-Forecast-Dashboard/blob/master/screehshots/largeScreen.png?raw=true)
 var forecastNbOfDays = 8;<br/> 
-var hourlyNbOfHours = 34;<br/> 
+var hourlyNbOfHours = 23;<br/> 
 var showScrollingAlerts = true;<br/>
 var showCurrentWeather = true;<br/>
 var showCurrentIcon = true;<br/>
 var showCurrentSummary = true;<br/>
+var showCurrentWindBearing = true;<br/>
 var showCurrentDateTime = true;<br/>
 var showForecastIcon = true;<br/>
 var showForecastSummary = true;<br/>
+var showForecastWind = true;<br/>
+var showForecastWindBearing = true;<br/>
 var showHourlyIcon = true;<br/>
+var showHourlyWind = true;<br/>
+var showHourlyWindBearing = true;<br/>
 
 ***
 
